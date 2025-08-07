@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X Words - Oxford Dictionary</title>
+    <style>
+        /* Base Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to right, #ece9e6, #ffffff);
+            padding: 40px 20px;
+            color: #333;
+        }
+
+        div {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            font-size: 2rem;
+            color: #6a1b9a;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        ol {
+            list-style-type: decimal;
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 12px;
+            transition: transform 0.2s ease;
+        }
+
+        li:hover {
+            transform: translateX(5px);
+        }
+
+        a {
+            text-decoration: none;
+            color: #1e88e5;
+            font-size: 1.05rem;
+            transition: color 0.2s ease;
+        }
+
+        a:hover {
+            color: #0d47a1;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <!-- <p>Y abbreviation...yarn bombing noun (1)</p> -->
+
+        <!-- <div id="result01"> -->
+            <ol>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/y_3" title="Y abbreviation definition">Y abbreviation</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/y-chromosome" title="Y chromosome noun definition">Y chromosome noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/y_1" title="Y noun definition">Y noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/y_2" title="-y suffix definition">-y suffix</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/y_4" title="Y symbol definition">Y symbol</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/y-all" title="y'all pronoun definition">y'all pronoun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/y-frontstm" title="Y-Fronts noun definition">Y-Fronts noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/ya" title="ya pronoun, determiner definition">ya pronoun, determiner</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yaar" title="yaar noun definition">yaar noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yacht" title="yacht noun definition">yacht noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yachting" title="yachting noun definition">yachting noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yachtsman" title="yachtsman noun definition">yachtsman noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yachtswoman" title="yachtswoman noun definition">yachtswoman noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yack" title="yack verb definition">yack verb</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yada-yada-yada" title="yada yada yada exclamation definition">yada yada yada exclamation</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yah" title="yah exclamation definition">yah exclamation</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yahoo_2" title="yahoo exclamation definition">yahoo exclamation</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yahoo_1" title="yahoo noun definition">yahoo noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yahoo-tm" title="Yahoo! definition">Yahoo!</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yahweh" title="Yahweh noun definition">Yahweh noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yak_1" title="yak noun definition">yak noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yak_2" title="yak verb definition">yak verb</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yakka" title="yakka noun definition">yakka noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yakuza" title="yakuza noun definition">yakuza noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yale-locktm" title="Yale lock noun definition">Yale lock noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yale-university" title="Yale University definition">Yale University</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yalta" title="Yalta definition">Yalta</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yam" title="yam noun definition">yam noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yammer" title="yammer verb definition">yammer verb</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yang" title="yang noun definition">yang noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yank_2" title="yank noun definition">yank noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yank_3" title="Yank noun definition">Yank noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yank_1" title="yank verb definition">yank verb</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yankee-doodle" title="Yankee Doodle definition">Yankee Doodle</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yankee-doodle-dandy" title="Yankee Doodle Dandy definition">Yankee Doodle Dandy</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yankee" title="Yankee noun definition">Yankee noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yap_1" title="yap noun definition">yap noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yap_2" title="yap verb definition">yap verb</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yard" title="yard noun definition">yard noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yard-sale" title="yard sale noun definition">yard sale noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yardage" title="yardage noun definition">yardage noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yardarm" title="yardarm noun definition">yardarm noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yardbird" title="yardbird noun definition">yardbird noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yardie" title="Yardie noun definition">Yardie noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yardstick" title="yardstick noun definition">yardstick noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yardwork" title="yardwork noun definition">yardwork noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yarmulke" title="yarmulke noun definition">yarmulke noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yarn-bomb" title="yarn bomb verb definition">yarn bomb verb</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yarn-bomber" title="yarn bomber noun definition">yarn bomber noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yarn-bombing" title="yarn bombing noun definition">yarn bombing noun</a></li>
+            <!-- </ol> -->
+        <!-- </div> -->
+        <!-- <p>yarn noun...Yellow Pages noun (2)</p> -->
+        <!-- <div id="result02"> -->
+            <!-- <ul> -->
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yarn" title="yarn noun definition">yarn noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yarrow" title="yarrow noun definition">yarrow noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yashmak" title="yashmak noun definition">yashmak noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yasmin" title="Yasmin definition">Yasmin</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yatra" title="yatra noun definition">yatra noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yaw_1" title="yaw noun definition">yaw noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yaw_2" title="yaw verb definition">yaw verb</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yawl" title="yawl noun definition">yawl noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yawn_2" title="yawn noun definition">yawn noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yawn_1" title="yawn verb definition">yawn verb</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yawny" title="yawny adjective definition">yawny adjective</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yaws" title="yaws noun definition">yaws noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yay_2" title="yay adverb definition">yay adverb</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yay_1" title="yay exclamation definition">yay exclamation</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yd" title="yd abbreviation definition">yd abbreviation</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/ye_2" title="ye determiner definition">ye determiner</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/ye-olde" title="ye olde definition">ye olde</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/ye_1" title="ye pronoun definition">ye pronoun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yea" title="yea adverb, noun definition">yea adverb, noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yeah" title="yeah exclamation definition">yeah exclamation</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/year-end_1" title="year end noun definition">year end noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/year" title="year noun definition">year noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/year-end_2" title="year-end adjective definition">year-end adjective</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/year-long" title="year-long adjective definition">year-long adjective</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/year-round" title="year-round adjective definition">year-round adjective</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yearbook" title="yearbook noun definition">yearbook noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yearling" title="yearling noun definition">yearling noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yearly_2" title="yearly adjective definition">yearly adjective</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yearly_1" title="yearly adverb definition">yearly adverb</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yearn" title="yearn verb definition">yearn verb</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yearning" title="yearning noun definition">yearning noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yearningly" title="yearningly adverb definition">yearningly adverb</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yeast-extract" title="yeast extract noun definition">yeast extract noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yeast-infection" title="yeast infection noun definition">yeast infection noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yeast" title="yeast noun definition">yeast noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yeasty" title="yeasty adjective definition">yeasty adjective</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yebo" title="yebo exclamation definition">yebo exclamation</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yech" title="yech exclamation definition">yech exclamation</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yehudi-menuhin" title="Yehudi Menuhin definition">Yehudi Menuhin</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yell_2" title="yell noun definition">yell noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yell_1" title="yell verb definition">yell verb</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yellow_1" title="yellow adjective definition">yellow adjective</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yellow-card" title="yellow card noun definition">yellow card noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yellow-fever" title="yellow fever noun definition">yellow fever noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yellow-flag" title="yellow flag noun definition">yellow flag noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yellow-jacket" title="yellow jacket noun definition">yellow jacket noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yellow-journalism" title="yellow journalism noun definition">yellow journalism noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yellow-line" title="yellow line noun definition">yellow line noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yellow_2" title="yellow noun definition">yellow noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yellow-pagestm" title="Yellow Pages noun definition">Yellow Pages noun</a></li>
+            <!-- </ul> -->
+        <!-- </div> -->
+        <!-- <p>yellow ribbon noun...YMCA noun (3)</p> -->
+        <!-- <div id="result03"> -->
+            <!-- <ul> -->
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yellow-ribbon" title="yellow ribbon noun definition">yellow ribbon noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yellow_3" title="yellow verb definition">yellow verb</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yellow-bellied" title="yellow-bellied adjective definition">yellow-bellied adjective</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yellow-belly" title="yellow-belly noun definition">yellow-belly noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yellowfin" title="yellowfin noun definition">yellowfin noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yellowhammer" title="yellowhammer noun definition">yellowhammer noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yellowish" title="yellowish adjective definition">yellowish adjective</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yellowknife" title="Yellowknife definition">Yellowknife</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yellowness" title="yellowness noun definition">yellowness noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yellowstone-national-park" title="Yellowstone National Park definition">Yellowstone National Park</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yelp_1" title="yelp noun definition">yelp noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yelp_2" title="yelp verb definition">yelp verb</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yemen" title="Yemen noun definition">Yemen noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yemeni" title="Yemeni noun, adjective definition">Yemeni noun, adjective</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yen" title="yen noun definition">yen noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yeoman" title="yeoman noun definition">yeoman noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yeoman-warder" title="Yeoman Warder noun definition">Yeoman Warder noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yeomanry" title="yeomanry noun definition">yeomanry noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yeow" title="yeow exclamation definition">yeow exclamation</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yep" title="yep exclamation definition">yep exclamation</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yer" title="yer pronoun, determiner definition">yer pronoun, determiner</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yerkes-observatory" title="Yerkes Observatory definition">Yerkes Observatory</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yes_1" title="yes exclamation definition">yes exclamation</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yes_2" title="yes noun definition">yes noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yes-minister" title="Yes, Minister definition">Yes, Minister</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yes-man" title="yes-man noun definition">yes-man noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yes-no-question" title="yes-no question noun definition">yes-no question noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yeshiva" title="yeshiva noun definition">yeshiva noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yessir" title="yessir exclamation definition">yessir exclamation</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yesterday_3" title="yesterday adjective definition">yesterday adjective</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yesterday_1" title="yesterday adverb definition">yesterday adverb</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yesterday_2" title="yesterday noun definition">yesterday noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yesteryear" title="yesteryear noun definition">yesteryear noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yet_1" title="yet adverb definition">yet adverb</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yet_2" title="yet conjunction definition">yet conjunction</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yeti" title="yeti noun definition">yeti noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yew" title="yew noun definition">yew noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yha" title="YHA abbreviation definition">YHA abbreviation</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yid" title="yid noun definition">yid noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yiddish_1" title="Yiddish adjective definition">Yiddish adjective</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yiddish_2" title="Yiddish noun definition">Yiddish noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yield_1" title="yield noun definition">yield noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yield-to" title="yield to phrasal verb definition">yield to phrasal verb</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yield_2" title="yield verb definition">yield verb</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yielding" title="yielding adjective definition">yielding adjective</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yikes" title="yikes exclamation definition">yikes exclamation</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yin" title="yin noun definition">yin noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yippee" title="yippee exclamation definition">yippee exclamation</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/ylang-ylang" title="ylang-ylang noun definition">ylang-ylang noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/ymca" title="YMCA noun definition">YMCA noun</a></li>
+            <!-- </ul> -->
+        <!-- </div> -->
+        <!-- <p>YMMV abbreviation...you'll short form (4)</p> -->
+        <!-- <div id="result04"> -->
+            <!-- <ul> -->
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/ymmv" title="YMMV abbreviation definition">YMMV abbreviation</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yo" title="yo exclamation definition">yo exclamation</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yo-yo_2" title="yo-yo adjective definition">yo-yo adjective</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yo-yo_3" title="yo-yo noun definition">yo-yo noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yo-yo_1" title="yo-yo verb definition">yo-yo verb</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yob" title="yob noun definition">yob noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yobbish" title="yobbish adjective definition">yobbish adjective</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yocto" title="yocto- combining form definition">yocto- combining form</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yodel_2" title="yodel noun definition">yodel noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yodel_1" title="yodel verb definition">yodel verb</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yoga" title="yoga noun definition">yoga noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yogi-bear" title="Yogi Bear definition">Yogi Bear</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yogi" title="yogi noun definition">yogi noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yogi-berra" title="‘Yogi' Berra definition">‘Yogi' Berra</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yogic" title="yogic adjective definition">yogic adjective</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yogic-flyer" title="yogic flyer noun definition">yogic flyer noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yogic-flying" title="yogic flying noun definition">yogic flying noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yogurt" title="yogurt noun definition">yogurt noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yoke_1" title="yoke noun definition">yoke noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yoke_2" title="yoke verb definition">yoke verb</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yokel" title="yokel noun definition">yokel noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yolk" title="yolk noun definition">yolk noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yolo" title="YOLO abbreviation definition">YOLO abbreviation</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yom-kippur" title="Yom Kippur noun definition">Yom Kippur noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yomp_1" title="yomp noun definition">yomp noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yomp_2" title="yomp verb definition">yomp verb</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yon_2" title="yon adverb definition">yon adverb</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yon_1" title="yon determiner definition">yon determiner</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yonder_1" title="yonder adverb definition">yonder adverb</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yonder_2" title="yonder determiner definition">yonder determiner</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yonks" title="yonks noun definition">yonks noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yoo-hoo" title="yoo-hoo exclamation definition">yoo-hoo exclamation</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yoof_1" title="yoof adjective definition">yoof adjective</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yoof_2" title="yoof noun definition">yoof noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yore" title="yore noun definition">yore noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yorick" title="Yorick definition">Yorick</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/york" title="York definition">York</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/york-minster" title="York Minster definition">York Minster</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yorkist" title="Yorkist noun definition">Yorkist noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yorkshire" title="Yorkshire definition">Yorkshire</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yorkshire-pudding" title="Yorkshire pudding noun definition">Yorkshire pudding noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yorkshire-terrier" title="Yorkshire terrier noun definition">Yorkshire terrier noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yorktown" title="Yorktown definition">Yorktown</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yoruba" title="Yoruba noun definition">Yoruba noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yosemite-national-park" title="Yosemite National Park definition">Yosemite National Park</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yosemite-sam" title="Yosemite Sam definition">Yosemite Sam</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yotta" title="yotta- combining form definition">yotta- combining form</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/you" title="you pronoun definition">you pronoun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/you-d" title="you'd short form definition">you'd short form</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/you-ll" title="you'll short form definition">you'll short form</a></li>
+            <!-- </ul> -->
+        <!-- </div> -->
+        <!-- <p>you're short form...yum exclamation (5)</p> -->
+        <!-- <div id="result05"> -->
+            <!-- <ul> -->
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/you-re" title="you're short form definition">you're short form</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/you-ve" title="you've short form definition">you've short form</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/you-all" title="you-all pronoun definition">you-all pronoun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/you-know-what" title="you-know-what pronoun definition">you-know-what pronoun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/you-know-who" title="you-know-who pronoun definition">you-know-who pronoun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/young_1" title="young adjective definition">young adjective</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/young-adult_2" title="young adult adjective definition">young adult adjective</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/young-adult_1" title="young adult noun definition">young adult noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/young_2" title="young noun definition">young noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/young-offender-institution" title="young offender institution noun definition">young offender institution noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/young-offender" title="young offender noun definition">young offender noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/young-person" title="young person noun definition">young person noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/young-thing" title="young thing noun definition">young thing noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/young-turk" title="young Turk noun definition">young Turk noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/youngish" title="youngish adjective definition">youngish adjective</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/youngster" title="youngster noun definition">youngster noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/your" title="your determiner definition">your determiner</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yours" title="yours pronoun definition">yours pronoun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yourself" title="yourself pronoun definition">yourself pronoun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/youse" title="youse pronoun definition">youse pronoun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/youth-club" title="youth club noun definition">youth club noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/youth-court" title="youth court noun definition">youth court noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/youth-custody" title="youth custody noun definition">youth custody noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/youth-hostel" title="youth hostel noun definition">youth hostel noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/youth-hostelling" title="youth hostelling noun definition">youth hostelling noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/youth" title="youth noun definition">youth noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/youthful" title="youthful adjective definition">youthful adjective</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/youthfully" title="youthfully adverb definition">youthfully adverb</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/youthfulness" title="youthfulness noun definition">youthfulness noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/youthquake" title="youthquake noun definition">youthquake noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/youtubetm" title="YouTube noun definition">YouTube noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/youtuber" title="YouTuber noun definition">YouTuber noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yowl_1" title="yowl noun definition">yowl noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yowl_2" title="yowl verb definition">yowl verb</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/ypres" title="Ypres definition">Ypres</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yr" title="yr abbreviation definition">yr abbreviation</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yr-wyddfa" title="Yr Wyddfa definition">Yr Wyddfa</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/ytterbium" title="ytterbium noun definition">ytterbium noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yttrium" title="yttrium noun definition">yttrium noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yuan" title="yuan noun definition">yuan noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yucca" title="yucca noun definition">yucca noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yuck" title="yuck exclamation definition">yuck exclamation</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yucky" title="yucky adjective definition">yucky adjective</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yue" title="Yue noun definition">Yue noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yukata" title="yukata noun definition">yukata noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yuks" title="yuks noun definition">yuks noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yule-log" title="yule log noun definition">yule log noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yule" title="Yule noun definition">Yule noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yuletide" title="Yuletide noun definition">Yuletide noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yum" title="yum exclamation definition">yum exclamation</a></li>
+            <!-- </ul> -->
+        <!-- </div> -->
+        <!-- <p>yummy adjective...YWCA noun (6)</p> -->
+        <!-- <div id="result06"> -->
+            <!-- <ul> -->
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yummy" title="yummy adjective definition">yummy adjective</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yummy-mummy" title="yummy mummy noun definition">yummy mummy noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yup" title="yup exclamation definition">yup exclamation</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yupik" title="Yupik noun definition">Yupik noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yuppie" title="yuppie noun definition">yuppie noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yuppification" title="yuppification noun definition">yuppification noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yuppify" title="yuppify verb definition">yuppify verb</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yurt" title="yurt noun definition">yurt noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yuzu" title="yuzu noun definition">yuzu noun</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/yvonne" title="Yvonne definition">Yvonne</a></li>
+                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/ywca" title="YWCA noun definition">YWCA noun</a></li>
+            </ol>
+        <!-- </div> -->
+    </div>
+</body>
+
+</html>

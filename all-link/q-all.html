@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X Words - Oxford Dictionary</title>
+    <style>
+        /* Base Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to right, #ece9e6, #ffffff);
+            padding: 40px 20px;
+            color: #333;
+        }
+
+        div {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            font-size: 2rem;
+            color: #6a1b9a;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        ol {
+            list-style-type: decimal;
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 12px;
+            transition: transform 0.2s ease;
+        }
+
+        li:hover {
+            transform: translateX(5px);
+        }
+
+        a {
+            text-decoration: none;
+            color: #1e88e5;
+            font-size: 1.05rem;
+            transition: color 0.2s ease;
+        }
+
+        a:hover {
+            color: #0d47a1;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <!-- <div class="border"> -->
+            <!-- <p>Q &amp; A noun...quagmire noun (1) </p> -->
+            <!-- <div id="result"> -->
+                <ol>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/q-a" title="Q &amp; A noun definition">Q &amp; A noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/q_2" title="Q abbreviation definition">Q abbreviation</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/q_1" title="Q noun definition">Q noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/q-tiptm" title="Q-tip noun definition">Q-tip noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/q-v" title="q.v. abbreviation definition">q.v. abbreviation</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/qa" title="QA abbreviation definition">QA abbreviation</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/qabalah" title="Qabalah noun definition">Qabalah noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/qatar" title="Qatar noun definition">Qatar noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/qatari" title="Qatari noun, adjective definition">Qatari noun, adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/qb" title="QB abbreviation definition">QB abbreviation</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/qc" title="QC noun, abbreviation definition">QC noun, abbreviation</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/qe" title="QE abbreviation definition">QE abbreviation</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/qed" title="QED abbreviation definition">QED abbreviation</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/qes" title="QES definition">QES</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/qi" title="qi noun definition">qi noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/qiblah" title="qiblah noun definition">qiblah noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/qld" title="Qld abbreviation definition">Qld abbreviation</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/qpr" title="QPR definition">QPR</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/qr-codetm" title="QR code noun definition">QR code noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/qt" title="qt abbreviation definition">qt abbreviation</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/qtr" title="qtr. abbreviation definition">qtr. abbreviation</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/qua" title="qua preposition definition">qua preposition</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quack_1" title="quack noun definition">quack noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quack_2" title="quack verb definition">quack verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quackery" title="quackery noun definition">quackery noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quad-bike" title="quad bike noun definition">quad bike noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quad" title="quad noun definition">quad noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quadrangle" title="quadrangle noun definition">quadrangle noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quadrangular" title="quadrangular adjective definition">quadrangular adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quadrant" title="quadrant noun definition">quadrant noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quadraphonic" title="quadraphonic adjective definition">quadraphonic adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quadratic" title="quadratic adjective definition">quadratic adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quadri" title="quadri- combining form definition">quadri- combining form</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quadriceps" title="quadriceps noun definition">quadriceps noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quadrilateral_2" title="quadrilateral adjective definition">quadrilateral adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quadrilateral_1" title="quadrilateral noun definition">quadrilateral noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quadrille" title="quadrille noun definition">quadrille noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quadrillion" title="quadrillion number definition">quadrillion number</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quadriplegia" title="quadriplegia noun definition">quadriplegia noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quadriplegic_2" title="quadriplegic adjective definition">quadriplegic adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quadriplegic_1" title="quadriplegic noun definition">quadriplegic noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quadrophonic" title="quadrophonic adjective definition">quadrophonic adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quadruped" title="quadruped noun definition">quadruped noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quadruple_2" title="quadruple adjective definition">quadruple adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quadruple_1" title="quadruple verb definition">quadruple verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quadruplet" title="quadruplet noun definition">quadruplet noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quads" title="quads noun definition">quads noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quaff" title="quaff verb definition">quaff verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quagga" title="quagga noun definition">quagga noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quagmire" title="quagmire noun definition">quagmire noun</a></li>
+                            <!-- </ul> -->
+            <!-- </div> -->
+            <!-- <p>quahog noun...quarrel verb (2) </p> -->
+            <!-- <div id="result"> -->
+                <!-- <ul> -->
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quahog" title="quahog noun definition">quahog noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quail_1" title="quail noun definition">quail noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quail_2" title="quail verb definition">quail verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quaint" title="quaint adjective definition">quaint adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quaintly" title="quaintly adverb definition">quaintly adverb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quaintness" title="quaintness noun definition">quaintness noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quake_2" title="quake noun definition">quake noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quake_1" title="quake verb definition">quake verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quaker_2" title="Quaker adjective definition">Quaker adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quaker_1" title="Quaker noun definition">Quaker noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quaker-oatstm" title="Quaker Oats definition">Quaker Oats</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/qualification" title="qualification noun definition">qualification noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/qualified" title="qualified adjective definition">qualified adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/qualifier" title="qualifier noun definition">qualifier noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/qualify" title="qualify verb definition">qualify verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/qualitative" title="qualitative adjective definition">qualitative adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/qualitatively" title="qualitatively adverb definition">qualitatively adverb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quality_2" title="quality adjective definition">quality adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quality-assurance" title="quality assurance noun definition">quality assurance noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quality-control" title="quality control noun definition">quality control noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quality-newspaper" title="quality newspaper noun definition">quality newspaper noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quality_1" title="quality noun definition">quality noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quality-of-life" title="quality of life noun definition">quality of life noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quality-time" title="quality time noun definition">quality time noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/qualm" title="qualm noun definition">qualm noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quandary" title="quandary noun definition">quandary noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quango" title="quango noun definition">quango noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quant" title="quant noun definition">quant noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quanta" title="quanta noun definition">quanta noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quantifiable" title="quantifiable adjective definition">quantifiable adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quantification" title="quantification noun definition">quantification noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quantifier" title="quantifier noun definition">quantifier noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quantify" title="quantify verb definition">quantify verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quantitative" title="quantitative adjective definition">quantitative adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quantitative-analyst" title="quantitative analyst noun definition">quantitative analyst noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quantitative-easing" title="quantitative easing noun definition">quantitative easing noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quantitatively" title="quantitatively adverb definition">quantitatively adverb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quantity" title="quantity noun definition">quantity noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quantity-surveyor" title="quantity surveyor noun definition">quantity surveyor noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quantrill-s-raiders" title="Quantrill's Raiders noun definition">Quantrill's Raiders noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quantum-leap" title="quantum leap noun definition">quantum leap noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quantum-mechanics" title="quantum mechanics noun definition">quantum mechanics noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quantum" title="quantum noun definition">quantum noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quantum-physics" title="quantum physics noun definition">quantum physics noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quantum-theory" title="quantum theory noun definition">quantum theory noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quarantine_1" title="quarantine noun definition">quarantine noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quarantine_2" title="quarantine verb definition">quarantine verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quark" title="quark noun definition">quark noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quarrel_1" title="quarrel noun definition">quarrel noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quarrel_2" title="quarrel verb definition">quarrel verb</a></li>
+                            <!-- </ul> -->
+            <!-- </div> -->
+            <!-- <p>quarrel with phrasal verb...queen of puddings noun (3) </p> -->
+            <!-- <div id="result"> -->
+                <!-- <ul> -->
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quarrel-with" title="quarrel with phrasal verb definition">quarrel with phrasal verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quarrelsome" title="quarrelsome adjective definition">quarrelsome adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quarry_1" title="quarry noun definition">quarry noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quarry-tile" title="quarry tile noun definition">quarry tile noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quarry_2" title="quarry verb definition">quarry verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quarrying" title="quarrying noun definition">quarrying noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quart" title="quart noun definition">quart noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quarter-day" title="quarter day noun definition">quarter day noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quarter-horse" title="Quarter Horse noun definition">Quarter Horse noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quarter-note" title="quarter note noun definition">quarter note noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quarter_1" title="quarter noun definition">quarter noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quarter-sessions" title="quarter sessions noun definition">quarter sessions noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quarter_2" title="quarter verb definition">quarter verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quarter-final" title="quarter-final noun definition">quarter-final noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quarter-finalist" title="quarter-finalist noun definition">quarter-finalist noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quarter-tone" title="quarter-tone noun definition">quarter-tone noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quarterback_1" title="quarterback noun definition">quarterback noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quarterback_2" title="quarterback verb definition">quarterback verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quarterdeck" title="quarterdeck noun definition">quarterdeck noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quarterly_1" title="quarterly adjective definition">quarterly adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quarterly_2" title="quarterly adverb definition">quarterly adverb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quarterly_3" title="quarterly noun definition">quarterly noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quartermaster" title="quartermaster noun definition">quartermaster noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quartet" title="quartet noun definition">quartet noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quartile" title="quartile noun definition">quartile noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quarto" title="quarto noun definition">quarto noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quartz" title="quartz noun definition">quartz noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quasar" title="quasar noun definition">quasar noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quash" title="quash verb definition">quash verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quasi" title="quasi- combining form definition">quasi- combining form</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quatercentenary" title="quatercentenary noun definition">quatercentenary noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quatrain" title="quatrain noun definition">quatrain noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quaver_2" title="quaver noun definition">quaver noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quaver_1" title="quaver verb definition">quaver verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quavery" title="quavery adjective definition">quavery adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quay" title="quay noun definition">quay noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quayside" title="quayside noun definition">quayside noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queasily" title="queasily adverb definition">queasily adverb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queasiness" title="queasiness noun definition">queasiness noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queasy" title="queasy adjective definition">queasy adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quebec" title="Quebec definition">Quebec</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quebec-city" title="Quebec City definition">Quebec City</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quechua" title="Quechua noun definition">Quechua noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queen_2" title="Queen definition">Queen</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queen-anne" title="Queen Anne definition">Queen Anne</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queen-bee" title="queen bee noun definition">queen bee noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queen-mary" title="Queen Mary definition">Queen Mary</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queen-mother" title="queen mother noun definition">queen mother noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queen_1" title="queen noun definition">queen noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queen-of-puddings" title="queen of puddings noun definition">queen of puddings noun</a></li>
+                            <!-- </ul> -->
+            <!-- </div> -->
+            <!-- <p>Queen Victoria...quibble verb (4) </p> -->
+            <!-- <div id="result"> -->
+                <!-- <ul> -->
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queen-victoria" title="Queen Victoria definition">Queen Victoria</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queen-s-award-for-enterprise" title="Queen's Award for Enterprise noun definition">Queen's Award for Enterprise noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queen-s-bench" title="Queen's Bench noun definition">Queen's Bench noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queen-s-birthday" title="Queen's Birthday noun definition">Queen's Birthday noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queen-s-club" title="Queen's Club definition">Queen's Club</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queen-s-counsel" title="Queen's Counsel noun definition">Queen's Counsel noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queen-s-evidence" title="Queen's evidence noun definition">Queen's evidence noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queen-s-park-rangers" title="Queen's Park Rangers definition">Queen's Park Rangers</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queen-s-university-belfast" title="Queen's University, Belfast definition">Queen's University, Belfast</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queen-size" title="queen-size adjective definition">queen-size adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queenly" title="queenly adjective definition">queenly adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queens" title="Queens definition">Queens</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queensberry-rules" title="Queensberry Rules noun definition">Queensberry Rules noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queensland" title="Queensland definition">Queensland</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queer_1" title="queer adjective definition">queer adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queer-eye" title="Queer Eye definition">Queer Eye</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queer_2" title="queer noun definition">queer noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queer_3" title="queer verb definition">queer verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queerly" title="queerly adverb definition">queerly adverb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queerness" title="queerness noun definition">queerness noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quell" title="quell verb definition">quell verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quench" title="quench verb definition">quench verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quern" title="quern noun definition">quern noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/querulous" title="querulous adjective definition">querulous adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/querulously" title="querulously adverb definition">querulously adverb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/query-language" title="query language noun definition">query language noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/query_1" title="query noun definition">query noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/query_2" title="query verb definition">query verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quesadilla" title="quesadilla noun definition">quesadilla noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quest_1" title="quest noun definition">quest noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quest_2" title="quest verb definition">quest verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/question-mark" title="question mark noun definition">question mark noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/question-master" title="question master noun definition">question master noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/question_1" title="question noun definition">question noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/question-tag" title="question tag noun definition">question tag noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/question-time" title="Question Time definition">Question Time</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/question_2" title="question verb definition">question verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/questionable" title="questionable adjective definition">questionable adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/questionably" title="questionably adverb definition">questionably adverb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/questioner" title="questioner noun definition">questioner noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/questioning_2" title="questioning adjective definition">questioning adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/questioning_1" title="questioning noun definition">questioning noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/questioningly" title="questioningly adverb definition">questioningly adverb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/questionnaire" title="questionnaire noun definition">questionnaire noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queue_1" title="queue noun definition">queue noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queue_2" title="queue verb definition">queue verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/queue-jumping" title="queue-jumping noun definition">queue-jumping noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/qui-vive" title="qui vive noun definition">qui vive noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quibble_2" title="quibble noun definition">quibble noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quibble_1" title="quibble verb definition">quibble verb</a></li>
+                            <!-- </ul> -->
+            <!-- </div> -->
+            <!-- <p>quiche noun...quintessentially adverb (5) </p> -->
+            <!-- <div id="result"> -->
+                <!-- <ul> -->
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quiche" title="quiche noun definition">quiche noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quick_1" title="quick adjective definition">quick adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quick_2" title="quick adverb definition">quick adverb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quick_3" title="quick noun definition">quick noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quick-one" title="quick one noun definition">quick one noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quick-fire" title="quick-fire adjective definition">quick-fire adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quick-tempered" title="quick-tempered adjective definition">quick-tempered adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quick-witted" title="quick-witted adjective definition">quick-witted adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quicken" title="quicken verb definition">quicken verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quickie" title="quickie noun definition">quickie noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quicklime" title="quicklime noun definition">quicklime noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quickly" title="quickly adverb definition">quickly adverb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quickness" title="quickness noun definition">quickness noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quicksand" title="quicksand noun definition">quicksand noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quicksilver_2" title="quicksilver adjective definition">quicksilver adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quicksilver_1" title="quicksilver noun definition">quicksilver noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quickstep" title="quickstep noun definition">quickstep noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quid" title="quid noun definition">quid noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quid-pro-quo" title="quid pro quo noun definition">quid pro quo noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quiddity" title="quiddity noun definition">quiddity noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quiescence" title="quiescence noun definition">quiescence noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quiescent" title="quiescent adjective definition">quiescent adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quiet_1" title="quiet adjective definition">quiet adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quiet_2" title="quiet noun definition">quiet noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quiet_3" title="quiet verb definition">quiet verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quieten" title="quieten verb definition">quieten verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quietism" title="quietism noun definition">quietism noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quietist_1" title="quietist adjective definition">quietist adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quietist_2" title="quietist noun definition">quietist noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quietly" title="quietly adverb definition">quietly adverb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quietness" title="quietness noun definition">quietness noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quietude" title="quietude noun definition">quietude noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quietus" title="quietus noun definition">quietus noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quiff" title="quiff noun definition">quiff noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quila" title="quila noun definition">quila noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quill" title="quill noun definition">quill noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quilt" title="quilt noun definition">quilt noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quilted" title="quilted adjective definition">quilted adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quilting" title="quilting noun definition">quilting noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quim" title="quim noun definition">quim noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quin" title="quin noun definition">quin noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quince" title="quince noun definition">quince noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quincentenary" title="quincentenary noun definition">quincentenary noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quinine" title="quinine noun definition">quinine noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quinoa" title="quinoa noun definition">quinoa noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quins" title="Quins definition">Quins</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quint" title="quint noun definition">quint noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quintessence" title="quintessence noun definition">quintessence noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quintessential" title="quintessential adjective definition">quintessential adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quintessentially" title="quintessentially adverb definition">quintessentially adverb</a></li>
+                            <!-- </ul> -->
+            <!-- </div> -->
+        <!-- </div> -->
+        <!-- <div class="border"> -->
+            <!-- <p>quintet noun...Qwest (6) </p> -->
+            <!-- <div id="result"> -->
+                <!-- <ul> -->
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quintet" title="quintet noun definition">quintet noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quintile" title="quintile noun definition">quintile noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quintillion" title="quintillion number definition">quintillion number</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quintuple_1" title="quintuple adjective definition">quintuple adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quintuple_2" title="quintuple verb definition">quintuple verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quintuplet" title="quintuplet noun definition">quintuplet noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quip_1" title="quip noun definition">quip noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quip_2" title="quip verb definition">quip verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quire" title="quire noun definition">quire noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quirk_1" title="quirk noun definition">quirk noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quirk_2" title="quirk verb definition">quirk verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quirky" title="quirky adjective definition">quirky adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quisling" title="quisling noun definition">quisling noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quit" title="quit verb definition">quit verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quite" title="quite adverb definition">quite adverb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quits" title="quits adjective definition">quits adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quitter" title="quitter noun definition">quitter noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quiver_2" title="quiver noun definition">quiver noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quiver_1" title="quiver verb definition">quiver verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quixotic" title="quixotic adjective definition">quixotic adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quiz_1" title="quiz noun definition">quiz noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quiz-show" title="quiz show noun definition">quiz show noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quiz_2" title="quiz verb definition">quiz verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quizmaster" title="quizmaster noun definition">quizmaster noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quizzical" title="quizzical adjective definition">quizzical adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quizzically" title="quizzically adverb definition">quizzically adverb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quoit" title="quoit noun definition">quoit noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quoll" title="quoll noun definition">quoll noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quonset-huttm" title="Quonset hut noun definition">Quonset hut noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quorate" title="quorate adjective definition">quorate adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quorntm" title="Quorn noun definition">Quorn noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quorum" title="quorum noun definition">quorum noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quota" title="quota noun definition">quota noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quota-system" title="quota system noun definition">quota system noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quotable" title="quotable adjective definition">quotable adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quotation-marks" title="quotation marks noun definition">quotation marks noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quotation" title="quotation noun definition">quotation noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quote-unquote" title="Quote …Unquote definition">Quote …Unquote</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quote_2" title="quote noun definition">quote noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quote_1" title="quote verb definition">quote verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quoth" title="quoth verb definition">quoth verb</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quotidian" title="quotidian adjective definition">quotidian adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/quotient" title="quotient noun definition">quotient noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/qur-an" title="Qur'an noun definition">Qur'an noun</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/qwerty" title="QWERTY adjective definition">QWERTY adjective</a></li>
+                                <li><a href="https://www.oxfordlearnersdictionaries.com/definition/english/qwest" title="Qwest definition">Qwest</a></li>
+                            </ol>
+            <!-- </div> -->
+        <!-- </div> -->
+    </div>
+</body>
+
+</html>
